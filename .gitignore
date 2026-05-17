@@ -1,0 +1,57 @@
+# Ignore Luanti Bot configs and runtime logs (which contain IP addresses)
+bot.conf
+debug.txt
+*.log
+
+# Ignore OS-specific configurations and keys
+.DS_Store
+Thumbs.db
+*.key
+*.pem
+*.pub
+
+# Ignore all built binaries and executables
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.exp
+*.lib
+*.dmp
+
+# Ignore builds and cache directories
+build/
+build2/
+bin/
+cache/
+obj/
+ipch/
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.filters
+
+# Ignore documentation PDF/HTML and ebook source/assets that don't belong in code repo
+*.pdf
+*.zip
+*.tar.gz
+*.rar
+ebook/
+ebook_final.html
+ebook_footer.html
+ebook_full.md
+ebook_header.html
+ebook_template.html
+generate_html.py
+render.html
+render_static.html
+documentation.html
+documentation.md
+
+# Keep the raw source directory structure
+!luanti-0.4.17/
+!luanti-5.4.0/
+!bot_manager.py
